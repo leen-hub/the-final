@@ -1,0 +1,49 @@
+/* contact */
+body{
+      margin:0;
+      font-family:"Cairo",sans-serif;
+      background: linear-gradient(135deg, #cdb4ff, #a2d2ff);
+    }
+    .contact-container{
+      background: linear-gradient(135deg, #7209b7, #4cc9f0);
+      padding:40px;
+      border-radius:12px;
+      max-width:700px;
+      width: 70%;
+      box-shadow:0 10px 30px rgba(0,0,0,0.6);
+    }
+    h1{
+      text-align:center;
+      margin-bottom:20px;
+      color:#7a0707
+    }
+    p{
+        text-align:center;
+        margin-bottom:30px;
+        color:#000000;
+        max-width:800px;
+    }
+    form .field{
+      margin-bottom:15px;
+    }
+    form input, form textarea{
+      width:100%;
+      padding:12px;
+      border:none;
+      border-radius:8px;
+      background:#e1e1e1;
+      color:#000000;
+      font-size:15px;
+    }
+    form input:focus, form textarea:focus{
+      outline:2px solid #d32f2f;
+    }
+    .social a{
+      display:inline-block;
+      margin:0 10px;
+      font-size:26px;
+      color:#000000;
+      transition:0.3s;
+    }
+    .social a:hover{background: #4cc9f0;transform:scale(1.2); border-radius:25px; padding:10px;
+}
